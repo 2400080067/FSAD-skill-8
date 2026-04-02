@@ -1,0 +1,92 @@
+{
+  "info": {
+    "_postman_id": "b1b0f0c8-0000-4c0f-9b0c-123456789abc",
+    "name": "Product Search Module",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Collection for product-search-module endpoints"
+  },
+  "item": [
+    {
+      "name": "Get all products (sorted)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/products/sorted",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "products",
+            "sorted"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get products by category",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/products/category/Electronics",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "products",
+            "category",
+            "Electronics"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Filter by price range",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/products/filter?min=50&max=200",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "products",
+            "filter"
+          ],
+          "query": [
+            { "key": "min", "value": "50" },
+            { "key": "max", "value": "200" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Products more expensive than",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/products/expensive/300",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "products",
+            "expensive",
+            "300"
+          ]
+        }
+      }
+    }
+  ],
+  "event": [],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8081",
+      "type": "string"
+    }
+  ]
+}
